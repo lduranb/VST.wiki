@@ -20,7 +20,9 @@ Con el campo países se realiza la limpieza se renombra la variable Country como
 ![](https://github.com/lduranb/VST/blob/main/Capture4.PNG)
 * Género:                Genre
 Finalmente con la variable género se agrupa en un solo campo a quienes respodieron otro género o no quiere responder:
+
 ![](https://github.com/lduranb/VST/blob/main/Capture5.PNG)
+* No se transformó la variable City dada su extensión y de acuerdo con el diseño del tablero no se requería un nivel de desagregación de ciudad.
 
 ### Diseño del tablero
 Finalmente para alimentar el tablero se utilizan las variables transformadas:
@@ -36,4 +38,7 @@ Barras verticales:
 ![](https://github.com/lduranb/VST/blob/main/Capture7.PNG)
 Barras horizontales:
 ![](https://github.com/lduranb/VST/blob/main/Capture8.PNG)
+## Finalmente el tablero diseñado:
+![](https://github.com/lduranb/VST/blob/main/Capture9.PNG)
 
+[https://datastudio.google.com/s/g6DhNufgaDE](Dash Board Ask a Manager Salary 2021)
