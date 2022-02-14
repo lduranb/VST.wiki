@@ -41,4 +41,4 @@ Barras horizontales:
 ## Finalmente el tablero diseñado:
 ![](https://github.com/lduranb/VST/blob/main/Capture9.PNG)
 
-[https://datastudio.google.com/s/g6DhNufgaDE](Dash Board Ask a Manager Salary 2021)
+[Dash Board Ask a Manager Survey 2021](https://datastudio.google.com/s/g6DhNufgaDE)
